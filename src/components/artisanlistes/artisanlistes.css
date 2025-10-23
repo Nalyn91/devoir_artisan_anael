@@ -1,0 +1,80 @@
+.artisan-card {
+  display: block;
+  background: #66bb6a;
+  color: #fff;
+  border-radius: 6px;
+  padding: 16px;
+  margin: 10px 0;
+  text-decoration: none;
+  box-shadow: 0 2px 8px #0001;
+  transition: background 0.2s;
+}
+.artisan-card:hover {
+  background: #388e3c;
+}
+.artisan-nom {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+.artisan-metier, .artisan-ville {
+  font-size: 0.98rem;
+}
+.artisan-carte-link {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+.cartes-artisans {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 34px 48px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.artisan-carte {
+  background: #72c272;
+  border: 2px solid #d93;
+  border-radius: 8px;
+  padding: 14px 16px;
+  min-height: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-shadow: 1px 3px 14px #0001;
+  transition: transform 0.15s;
+}
+.artisan-carte:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 2px 8px 20px #0002;
+}
+.artisan-carte-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 3px;
+}
+.artisan-avatar {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+.artisan-nom {
+  font-weight: bold;
+  font-size: 1.05rem;
+  color: #222;
+}
+.artisan-note {
+  font-size: 1.04rem;
+  color: #222;
+  margin-bottom: 3px;
+}
+.star {
+  font-size: 1.05em;
+}
+.artisan-metier {
+  font-size: 0.98rem;
+  color: #333;
+}
